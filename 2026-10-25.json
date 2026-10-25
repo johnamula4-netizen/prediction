@@ -1,0 +1,88 @@
+{
+  "count": 1,
+  "predictions": [
+    {
+      "race_date": "2026-10-25",
+      "predicted_at": "16:24:34",
+      "venue": "京都",
+      "race_num": 12,
+      "race_title": "嵯峨野特別",
+      "race_confidence": 0.527213824592495,
+      "skipped": true,
+      "horses": [
+        {
+          "rank": 1,
+          "horse_num": 1,
+          "horse_name": "ペプチドレオン",
+          "ai_score": 0.448267132018117
+        },
+        {
+          "rank": 2,
+          "horse_num": 12,
+          "horse_name": "ポッドドンナー",
+          "ai_score": 0.2721518495548307
+        },
+        {
+          "rank": 3,
+          "horse_num": 5,
+          "horse_name": "アンビシャスヨシノ",
+          "ai_score": 0.25264148906482375
+        },
+        {
+          "rank": 4,
+          "horse_num": 11,
+          "horse_name": "ソニックステップ",
+          "ai_score": 0.18750965728161784
+        },
+        {
+          "rank": 5,
+          "horse_num": 9,
+          "horse_name": "フェスティヴドレス",
+          "ai_score": 0.18051807051873017
+        },
+        {
+          "rank": 6,
+          "horse_num": 8,
+          "horse_name": "ラヴオントップ",
+          "ai_score": 0.11033030442867162
+        },
+        {
+          "rank": 7,
+          "horse_num": 7,
+          "horse_name": "ジーベック",
+          "ai_score": 0.1014442116482374
+        },
+        {
+          "rank": 8,
+          "horse_num": 4,
+          "horse_name": "スーパージョック",
+          "ai_score": 0.09827830892432818
+        },
+        {
+          "rank": 9,
+          "horse_num": 3,
+          "horse_name": "ニホンピロカラット",
+          "ai_score": 0.09353027065345228
+        },
+        {
+          "rank": 10,
+          "horse_num": 6,
+          "horse_name": "ジュルナール",
+          "ai_score": 0.08794202162296536
+        },
+        {
+          "rank": 11,
+          "horse_num": 2,
+          "horse_name": "セールヴォラン",
+          "ai_score": 0.0723188167963605
+        },
+        {
+          "rank": 12,
+          "horse_num": 10,
+          "horse_name": "ラピダリア",
+          "ai_score": 0.05530305584901892
+        }
+      ]
+    }
+  ]
+}
