@@ -3,7 +3,7 @@
   "predictions": [
     {
       "race_date": "2026-12-13",
-      "predicted_at": "08:23:42",
+      "predicted_at": "08:24:33",
       "venue": "中京",
       "race_num": 1,
       "race_title": "2歳未勝利",
@@ -92,7 +92,7 @@
     },
     {
       "race_date": "2026-12-13",
-      "predicted_at": "08:23:42",
+      "predicted_at": "08:24:33",
       "venue": "中京",
       "race_num": 2,
       "race_title": "2歳未勝利",
@@ -199,7 +199,7 @@
     },
     {
       "race_date": "2026-12-13",
-      "predicted_at": "08:23:42",
+      "predicted_at": "08:24:33",
       "venue": "中京",
       "race_num": 3,
       "race_title": "3歳以上1勝クラス",
@@ -300,7 +300,7 @@
     },
     {
       "race_date": "2026-12-13",
-      "predicted_at": "08:23:42",
+      "predicted_at": "08:24:33",
       "venue": "中京",
       "race_num": 4,
       "race_title": "2歳未勝利",
@@ -413,7 +413,7 @@
     },
     {
       "race_date": "2026-12-13",
-      "predicted_at": "08:23:42",
+      "predicted_at": "08:24:33",
       "venue": "中京",
       "race_num": 6,
       "race_title": "3歳以上1勝クラス",
@@ -496,7 +496,7 @@
     },
     {
       "race_date": "2026-12-13",
-      "predicted_at": "08:23:42",
+      "predicted_at": "08:24:33",
       "venue": "中京",
       "race_num": 7,
       "race_title": "3歳以上1勝クラス",
@@ -573,7 +573,7 @@
     },
     {
       "race_date": "2026-12-13",
-      "predicted_at": "08:23:42",
+      "predicted_at": "08:24:33",
       "venue": "中京",
       "race_num": 8,
       "race_title": "3歳以上1勝クラス",
@@ -692,7 +692,7 @@
     },
     {
       "race_date": "2026-12-13",
-      "predicted_at": "08:23:42",
+      "predicted_at": "08:24:33",
       "venue": "中京",
       "race_num": 9,
       "race_title": "西尾特別",
@@ -805,7 +805,7 @@
     },
     {
       "race_date": "2026-12-13",
-      "predicted_at": "08:23:42",
+      "predicted_at": "08:24:33",
       "venue": "中京",
       "race_num": 10,
       "race_title": "犬山特別",
@@ -906,7 +906,7 @@
     },
     {
       "race_date": "2026-12-13",
-      "predicted_at": "08:23:42",
+      "predicted_at": "08:24:33",
       "venue": "中京",
       "race_num": 11,
       "race_title": "知立ステークス",
@@ -983,90 +983,90 @@
     },
     {
       "race_date": "2026-12-13",
-      "predicted_at": "08:23:42",
+      "predicted_at": "08:24:33",
       "venue": "中京",
       "race_num": 12,
       "race_title": "3歳以上1勝クラス",
-      "race_confidence": 1.1642792147932954,
+      "race_confidence": 1.1641829810751363,
       "skipped": false,
       "horses": [
         {
           "rank": 1,
           "horse_num": 15,
           "horse_name": "コレオシークエンス",
-          "ai_score": 0.9999999949327153
+          "ai_score": 0.999999994934346
         },
         {
           "rank": 2,
           "horse_num": 3,
           "horse_name": "スリラーナイト",
-          "ai_score": 0.8357207742396855
+          "ai_score": 0.8358170079618614
         },
         {
           "rank": 3,
           "horse_num": 1,
           "horse_name": "ショウナンマルチ",
-          "ai_score": 0.8098059907014067
+          "ai_score": 0.8099868798078397
         },
         {
           "rank": 4,
           "horse_num": 6,
           "horse_name": "ショウナンダイン",
-          "ai_score": 0.7786796568964415
+          "ai_score": 0.7788270790207553
         },
         {
           "rank": 5,
           "horse_num": 8,
           "horse_name": "アルディスティーノ",
-          "ai_score": 0.7373105803300591
+          "ai_score": 0.7374846354046648
         },
         {
           "rank": 6,
           "horse_num": 2,
           "horse_name": "ホワイトオーキッド",
-          "ai_score": 0.6382005971079555
+          "ai_score": 0.6385177158963783
         },
         {
           "rank": 7,
           "horse_num": 5,
           "horse_name": "ペカリーナ",
-          "ai_score": 0.41909729351096253
+          "ai_score": 0.41951042553982476
         },
         {
           "rank": 8,
           "horse_num": 9,
           "horse_name": "ゴーゴータカシ",
-          "ai_score": 0.40341990932341054
+          "ai_score": 0.4038435290953189
         },
         {
           "rank": 9,
           "horse_num": 13,
           "horse_name": "フジサン",
-          "ai_score": 0.23986378488246607
+          "ai_score": 0.2404231395718868
         },
         {
           "rank": 10,
           "horse_num": 10,
           "horse_name": "コスモレッド",
-          "ai_score": 0.19791739030031988
+          "ai_score": 0.19849054519325357
         },
         {
           "rank": 11,
           "horse_num": 12,
           "horse_name": "フェーダーローター",
-          "ai_score": 0.1671541064595401
+          "ai_score": 0.13591977432032568
         },
         {
           "rank": 12,
           "horse_num": 7,
           "horse_name": "オタルグリーン",
-          "ai_score": 0.0842331551008531
+          "ai_score": 0.08487733001805416
         },
         {
           "rank": 13,
           "horse_num": 4,
           "horse_name": "エナジーショット",
-          "ai_score": 0.022261112975323294
+          "ai_score": 0.022932359153792627
         },
         {
           "rank": 14,
@@ -1078,7 +1078,7 @@
     },
     {
       "race_date": "2026-12-13",
-      "predicted_at": "08:23:42",
+      "predicted_at": "08:24:33",
       "venue": "中山",
       "race_num": 1,
       "race_title": "2歳未勝利",
@@ -1185,7 +1185,7 @@
     },
     {
       "race_date": "2026-12-13",
-      "predicted_at": "08:23:42",
+      "predicted_at": "08:24:33",
       "venue": "中山",
       "race_num": 2,
       "race_title": "2歳未勝利",
@@ -1292,7 +1292,7 @@
     },
     {
       "race_date": "2026-12-13",
-      "predicted_at": "08:23:42",
+      "predicted_at": "08:24:33",
       "venue": "中山",
       "race_num": 3,
       "race_title": "2歳未勝利",
@@ -1399,7 +1399,7 @@
     },
     {
       "race_date": "2026-12-13",
-      "predicted_at": "08:23:42",
+      "predicted_at": "08:24:33",
       "venue": "中山",
       "race_num": 4,
       "race_title": "障害3歳以上未勝利",
@@ -1464,7 +1464,7 @@
     },
     {
       "race_date": "2026-12-13",
-      "predicted_at": "08:23:42",
+      "predicted_at": "08:24:33",
       "venue": "中山",
       "race_num": 7,
       "race_title": "2歳1勝クラス",
@@ -1565,7 +1565,7 @@
     },
     {
       "race_date": "2026-12-13",
-      "predicted_at": "08:23:42",
+      "predicted_at": "08:24:33",
       "venue": "中山",
       "race_num": 8,
       "race_title": "3歳以上1勝クラス",
@@ -1654,7 +1654,7 @@
     },
     {
       "race_date": "2026-12-13",
-      "predicted_at": "08:23:42",
+      "predicted_at": "08:24:33",
       "venue": "中山",
       "race_num": 9,
       "race_title": "霞ヶ浦特別",
@@ -1755,7 +1755,7 @@
     },
     {
       "race_date": "2026-12-13",
-      "predicted_at": "08:23:42",
+      "predicted_at": "08:24:33",
       "venue": "中山",
       "race_num": 10,
       "race_title": "師走ステークス",
@@ -1862,7 +1862,7 @@
     },
     {
       "race_date": "2026-12-13",
-      "predicted_at": "08:23:42",
+      "predicted_at": "08:24:33",
       "venue": "中山",
       "race_num": 11,
       "race_title": "カペラステークス",
@@ -1969,7 +1969,7 @@
     },
     {
       "race_date": "2026-12-13",
-      "predicted_at": "08:23:42",
+      "predicted_at": "08:24:33",
       "venue": "中山",
       "race_num": 12,
       "race_title": "3歳以上1勝クラス",
@@ -2076,7 +2076,7 @@
     },
     {
       "race_date": "2026-12-13",
-      "predicted_at": "08:23:43",
+      "predicted_at": "08:24:33",
       "venue": "阪神",
       "race_num": 1,
       "race_title": "2歳未勝利",
@@ -2153,7 +2153,7 @@
     },
     {
       "race_date": "2026-12-13",
-      "predicted_at": "08:23:43",
+      "predicted_at": "08:24:33",
       "venue": "阪神",
       "race_num": 2,
       "race_title": "2歳未勝利",
@@ -2224,7 +2224,7 @@
     },
     {
       "race_date": "2026-12-13",
-      "predicted_at": "08:23:43",
+      "predicted_at": "08:24:33",
       "venue": "阪神",
       "race_num": 3,
       "race_title": "2歳未勝利",
@@ -2319,7 +2319,7 @@
     },
     {
       "race_date": "2026-12-13",
-      "predicted_at": "08:23:43",
+      "predicted_at": "08:24:33",
       "venue": "阪神",
       "race_num": 4,
       "race_title": "2歳未勝利",
@@ -2396,7 +2396,7 @@
     },
     {
       "race_date": "2026-12-13",
-      "predicted_at": "08:23:43",
+      "predicted_at": "08:24:33",
       "venue": "阪神",
       "race_num": 7,
       "race_title": "3歳以上1勝クラス",
@@ -2509,7 +2509,7 @@
     },
     {
       "race_date": "2026-12-13",
-      "predicted_at": "08:23:43",
+      "predicted_at": "08:24:33",
       "venue": "阪神",
       "race_num": 8,
       "race_title": "3歳以上2勝クラス",
@@ -2616,7 +2616,7 @@
     },
     {
       "race_date": "2026-12-13",
-      "predicted_at": "08:23:43",
+      "predicted_at": "08:24:33",
       "venue": "阪神",
       "race_num": 9,
       "race_title": "オリオンステークス",
@@ -2681,7 +2681,7 @@
     },
     {
       "race_date": "2026-12-13",
-      "predicted_at": "08:23:42",
+      "predicted_at": "08:24:33",
       "venue": "阪神",
       "race_num": 10,
       "race_title": "灘ステークス",
@@ -2764,7 +2764,7 @@
     },
     {
       "race_date": "2026-12-13",
-      "predicted_at": "08:23:42",
+      "predicted_at": "08:24:33",
       "venue": "阪神",
       "race_num": 11,
       "race_title": "阪神ジュベナイルフィリーズ",
@@ -2883,7 +2883,7 @@
     },
     {
       "race_date": "2026-12-13",
-      "predicted_at": "08:23:43",
+      "predicted_at": "08:24:33",
       "venue": "阪神",
       "race_num": 12,
       "race_title": "甲東特別",
