@@ -3,84 +3,84 @@
   "predictions": [
     {
       "race_date": "2026-12-13",
-      "predicted_at": "08:35:41",
+      "predicted_at": "08:38:39",
       "venue": "中京",
       "race_num": 1,
       "race_title": "2歳未勝利",
-      "race_confidence": 1.1890227129810724,
+      "race_confidence": 1.1897634539100168,
       "skipped": false,
       "horses": [
         {
           "rank": 1,
           "horse_num": 12,
           "horse_name": "ミール",
-          "ai_score": 0.9999999951442384
+          "ai_score": 0.9999999951441102
         },
         {
           "rank": 2,
           "horse_num": 5,
           "horse_name": "ヴェールダムール",
-          "ai_score": 0.8109772763895552
+          "ai_score": 0.8102365354567332
         },
         {
           "rank": 3,
           "horse_num": 2,
           "horse_name": "ドッカイッチャッテ",
-          "ai_score": 0.6960824131806237
+          "ai_score": 0.6974933165649095
         },
         {
           "rank": 4,
           "horse_num": 7,
           "horse_name": "パクスフェリーチェ",
-          "ai_score": 0.5841828330411792
+          "ai_score": 0.5841638636908187
         },
         {
           "rank": 5,
           "horse_num": 10,
           "horse_name": "ヴェールネージュ",
-          "ai_score": 0.541472516360435
+          "ai_score": 0.5414517734213878
         },
         {
           "rank": 6,
           "horse_num": 13,
           "horse_name": "サンアンドスターズ",
-          "ai_score": 0.47893239703147655
+          "ai_score": 0.48105963394604245
         },
         {
           "rank": 7,
           "horse_num": 11,
           "horse_name": "ラブシンフォニー",
-          "ai_score": 0.4074285558900004
+          "ai_score": 0.4074017795890952
         },
         {
           "rank": 8,
           "horse_num": 6,
           "horse_name": "ハタシロサクラ",
-          "ai_score": 0.4050024255349854
+          "ai_score": 0.3943525180644374
         },
         {
           "rank": 9,
           "horse_num": 8,
           "horse_name": "マリンテティス",
-          "ai_score": 0.3745852906856113
+          "ai_score": 0.374550739026326
         },
         {
           "rank": 10,
           "horse_num": 9,
           "horse_name": "ミラクルケリー",
-          "ai_score": 0.30565064438131634
+          "ai_score": 0.30561439706652477
         },
         {
           "rank": 11,
           "horse_num": 3,
           "horse_name": "ソーハッピー",
-          "ai_score": 0.2714825435097325
+          "ai_score": 0.27247229771047254
         },
         {
           "rank": 12,
           "horse_num": 1,
           "horse_name": "ティンクルピクシー",
-          "ai_score": 0.08088964082873058
+          "ai_score": 0.091069560357314
         },
         {
           "rank": 13,
@@ -92,102 +92,102 @@
     },
     {
       "race_date": "2026-12-13",
-      "predicted_at": "08:35:41",
+      "predicted_at": "08:38:39",
       "venue": "中京",
       "race_num": 2,
       "race_title": "2歳未勝利",
-      "race_confidence": 1.0236368627193253,
+      "race_confidence": 1.0257196160875224,
       "skipped": true,
       "horses": [
         {
           "rank": 1,
           "horse_num": 1,
           "horse_name": "ヴァーヴイレヴン",
-          "ai_score": 0.9884606393219902
+          "ai_score": 0.9884606393333262
         },
         {
           "rank": 2,
           "horse_num": 6,
           "horse_name": "ギムナシオン",
-          "ai_score": 0.9528737661598345
+          "ai_score": 0.950766698602084
         },
         {
           "rank": 3,
           "horse_num": 13,
           "horse_name": "シングインザレイン",
-          "ai_score": 0.7771775224241876
+          "ai_score": 0.7767018088748484
         },
         {
           "rank": 4,
           "horse_num": 10,
           "horse_name": "リラドンナ",
-          "ai_score": 0.6659948306214657
+          "ai_score": 0.6660019609762963
         },
         {
           "rank": 5,
           "horse_num": 12,
           "horse_name": "ソットマツモト",
-          "ai_score": 0.5919980070812092
+          "ai_score": 0.5919610802453308
         },
         {
           "rank": 6,
           "horse_num": 3,
           "horse_name": "メイショウソウハ",
-          "ai_score": 0.5451879738921526
+          "ai_score": 0.5475296910300251
         },
         {
           "rank": 7,
           "horse_num": 11,
           "horse_name": "ウィナーズクロノ",
-          "ai_score": 0.5098906316708091
+          "ai_score": 0.5089901329775083
         },
         {
           "rank": 8,
           "horse_num": 14,
           "horse_name": "シャイック",
-          "ai_score": 0.48760498905810623
+          "ai_score": 0.4919771748800746
         },
         {
           "rank": 9,
           "horse_num": 5,
           "horse_name": "アーバーバイティ",
-          "ai_score": 0.4825950514367301
+          "ai_score": 0.4753622687127197
         },
         {
           "rank": 10,
           "horse_num": 15,
           "horse_name": "クレセンティア",
-          "ai_score": 0.42207773501851276
+          "ai_score": 0.4227403769764058
         },
         {
           "rank": 11,
           "horse_num": 8,
           "horse_name": "ソフィアビルド",
-          "ai_score": 0.2768957201840702
+          "ai_score": 0.27820643849865434
         },
         {
           "rank": 12,
           "horse_num": 16,
           "horse_name": "ウィアレギア",
-          "ai_score": 0.2457756910937791
+          "ai_score": 0.24731097024802318
         },
         {
           "rank": 13,
           "horse_num": 9,
           "horse_name": "コールドスリープ",
-          "ai_score": 0.23144801858805922
+          "ai_score": 0.23284333577319083
         },
         {
           "rank": 14,
           "horse_num": 4,
           "horse_name": "ソウラスフロス",
-          "ai_score": 0.18299305207126657
+          "ai_score": 0.18374444112144886
         },
         {
           "rank": 15,
           "horse_num": 7,
           "horse_name": "ナムラルピナス",
-          "ai_score": 0.17590132970396266
+          "ai_score": 0.17748556209664854
         },
         {
           "rank": 16,
@@ -199,108 +199,108 @@
     },
     {
       "race_date": "2026-12-13",
-      "predicted_at": "08:35:41",
+      "predicted_at": "08:38:39",
       "venue": "中京",
       "race_num": 3,
       "race_title": "3歳以上1勝クラス",
-      "race_confidence": 0.9444307308590179,
+      "race_confidence": 0.9298399036200792,
       "skipped": true,
       "horses": [
         {
           "rank": 1,
-          "horse_num": 4,
-          "horse_name": "タガノシルフィー",
-          "ai_score": 0.9347853047194835
+          "horse_num": 10,
+          "horse_name": "メイショウアボット",
+          "ai_score": 0.9270711459996058
         },
         {
           "rank": 2,
-          "horse_num": 10,
-          "horse_name": "メイショウアボット",
-          "ai_score": 0.9244669716318353
+          "horse_num": 4,
+          "horse_name": "タガノシルフィー",
+          "ai_score": 0.9240845816647963
         },
         {
           "rank": 3,
           "horse_num": 5,
           "horse_name": "ロードヴェルテクス",
-          "ai_score": 0.8908173055962824
+          "ai_score": 0.8800457382608663
         },
         {
           "rank": 4,
           "horse_num": 12,
           "horse_name": "レピュニット",
-          "ai_score": 0.8487310831130156
+          "ai_score": 0.8383302302174256
         },
         {
           "rank": 5,
-          "horse_num": 6,
-          "horse_name": "レイズレガシー",
-          "ai_score": 0.7803598160433229
+          "horse_num": 11,
+          "horse_name": "バケラッタ",
+          "ai_score": 0.7548422744839369
         },
         {
           "rank": 6,
-          "horse_num": 11,
-          "horse_name": "バケラッタ",
-          "ai_score": 0.763252256290452
+          "horse_num": 6,
+          "horse_name": "レイズレガシー",
+          "ai_score": 0.6834104048273697
         },
         {
           "rank": 7,
           "horse_num": 3,
           "horse_name": "タイセイモノリス",
-          "ai_score": 0.6026326686105009
+          "ai_score": 0.5948973390263949
         },
         {
           "rank": 8,
           "horse_num": 13,
           "horse_name": "コーシューパンジャ",
-          "ai_score": 0.5928022032654702
+          "ai_score": 0.5851727320255381
         },
         {
           "rank": 9,
           "horse_num": 2,
           "horse_name": "テンハートビート",
-          "ai_score": 0.5057902690223778
+          "ai_score": 0.4996930713967746
         },
         {
           "rank": 10,
           "horse_num": 1,
           "horse_name": "グランセレスト",
-          "ai_score": 0.30275708313059296
+          "ai_score": 0.29880413466728833
         },
         {
           "rank": 11,
           "horse_num": 8,
           "horse_name": "サマーブリザード",
-          "ai_score": 0.2576672880032929
+          "ai_score": 0.2512593263594957
         },
         {
           "rank": 12,
           "horse_num": 7,
           "horse_name": "ドルチェミスト",
-          "ai_score": 0.1871934320906433
+          "ai_score": 0.18458672448981853
         },
         {
           "rank": 13,
           "horse_num": 15,
           "horse_name": "ジャーナーリア",
-          "ai_score": 0.06629093064179994
+          "ai_score": 0.06569820006876481
         },
         {
           "rank": 14,
           "horse_num": 14,
           "horse_name": "シャープインサイト",
-          "ai_score": 0.05913107393272329
+          "ai_score": 0.05186817728289222
         },
         {
           "rank": 15,
           "horse_num": 9,
           "horse_name": "クラインシュミット",
-          "ai_score": 0.015625367539827333
+          "ai_score": 0.01562829822648991
         }
       ]
     },
     {
       "race_date": "2026-12-13",
-      "predicted_at": "08:35:41",
+      "predicted_at": "08:38:39",
       "venue": "中京",
       "race_num": 4,
       "race_title": "2歳未勝利",
@@ -323,7 +323,7 @@
           "rank": 3,
           "horse_num": 8,
           "horse_name": "ダルマッコ",
-          "ai_score": 0.5372720090314541
+          "ai_score": 0.5505844201988636
         },
         {
           "rank": 4,
@@ -335,7 +335,7 @@
           "rank": 5,
           "horse_num": 11,
           "horse_name": "ゲットザピーク",
-          "ai_score": 0.3768096250601354
+          "ai_score": 0.3713133306644279
         },
         {
           "rank": 6,
@@ -353,7 +353,7 @@
           "rank": 8,
           "horse_num": 2,
           "horse_name": "コスモコジオスコ",
-          "ai_score": 0.22999133773595926
+          "ai_score": 0.23680337654629877
         },
         {
           "rank": 9,
@@ -365,31 +365,31 @@
           "rank": 10,
           "horse_num": 5,
           "horse_name": "ヴィンチェローズ",
-          "ai_score": 0.07575576416271962
+          "ai_score": 0.07608041842821707
         },
         {
           "rank": 11,
           "horse_num": 9,
           "horse_name": "マイネルオレオル",
-          "ai_score": 0.054902403206536804
+          "ai_score": 0.05758111202023596
         },
         {
           "rank": 12,
           "horse_num": 7,
           "horse_name": "マイネルサリーレ",
-          "ai_score": 0.04194055964812484
+          "ai_score": 0.0421233084407647
         },
         {
           "rank": 13,
           "horse_num": 6,
           "horse_name": "ダノンブレイズ",
-          "ai_score": 0.0361443744041695
+          "ai_score": 0.036014550123985
         },
         {
           "rank": 14,
           "horse_num": 16,
           "horse_name": "コパノプリンストン",
-          "ai_score": 0.030546916508429056
+          "ai_score": 0.03015431600506648
         },
         {
           "rank": 15,
@@ -401,7 +401,7 @@
           "rank": 16,
           "horse_num": 1,
           "horse_name": "ワンコール",
-          "ai_score": 0.010776797521406067
+          "ai_score": 0.011470727229718555
         },
         {
           "rank": 17,
@@ -413,7 +413,7 @@
     },
     {
       "race_date": "2026-12-13",
-      "predicted_at": "08:35:41",
+      "predicted_at": "08:38:39",
       "venue": "中京",
       "race_num": 6,
       "race_title": "3歳以上1勝クラス",
@@ -496,72 +496,72 @@
     },
     {
       "race_date": "2026-12-13",
-      "predicted_at": "08:35:41",
+      "predicted_at": "08:38:39",
       "venue": "中京",
       "race_num": 7,
       "race_title": "3歳以上1勝クラス",
-      "race_confidence": 1.1267224388627812,
+      "race_confidence": 1.1151778429889583,
       "skipped": true,
       "horses": [
         {
           "rank": 1,
           "horse_num": 2,
           "horse_name": "ゼルダ",
-          "ai_score": 0.9999999945563149
+          "ai_score": 0.9999999945808341
         },
         {
           "rank": 2,
           "horse_num": 8,
           "horse_name": "タイセイレグノ",
-          "ai_score": 0.8732775495600115
+          "ai_score": 0.8848221455485419
         },
         {
           "rank": 3,
           "horse_num": 3,
           "horse_name": "オーシャンステラ",
-          "ai_score": 0.6412303654881124
+          "ai_score": 0.6429495917971432
         },
         {
           "rank": 4,
           "horse_num": 10,
           "horse_name": "ルシタニア",
-          "ai_score": 0.6361034421705841
+          "ai_score": 0.6380689044536055
         },
         {
           "rank": 5,
           "horse_num": 7,
           "horse_name": "ムーランオランジュ",
-          "ai_score": 0.47130948351560004
+          "ai_score": 0.47409527873317864
         },
         {
           "rank": 6,
           "horse_num": 5,
           "horse_name": "スターエンブレム",
-          "ai_score": 0.4640245769813709
+          "ai_score": 0.46662172876123814
         },
         {
           "rank": 7,
           "horse_num": 9,
           "horse_name": "エタンセル",
-          "ai_score": 0.35909286801921647
+          "ai_score": 0.3622929056438866
         },
         {
           "rank": 8,
           "horse_num": 11,
           "horse_name": "ココデイック",
-          "ai_score": 0.3540259409528684
+          "ai_score": 0.3571279052392617
         },
         {
           "rank": 9,
           "horse_num": 4,
           "horse_name": "ソルインフィニティ",
-          "ai_score": 0.26571013329481685
+          "ai_score": 0.2695179677322255
         },
         {
           "rank": 10,
           "horse_num": 1,
           "horse_name": "ヒサエノオモカゲ",
-          "ai_score": 0.08542167312698445
+          "ai_score": 0.09012578170591447
         },
         {
           "rank": 11,
@@ -573,7 +573,7 @@
     },
     {
       "race_date": "2026-12-13",
-      "predicted_at": "08:35:41",
+      "predicted_at": "08:38:39",
       "venue": "中京",
       "race_num": 8,
       "race_title": "3歳以上1勝クラス",
@@ -692,108 +692,108 @@
     },
     {
       "race_date": "2026-12-13",
-      "predicted_at": "08:35:41",
+      "predicted_at": "08:38:39",
       "venue": "中京",
       "race_num": 9,
       "race_title": "西尾特別",
-      "race_confidence": 1.1471404973119619,
+      "race_confidence": 1.147008710016708,
       "skipped": false,
       "horses": [
         {
           "rank": 1,
           "horse_num": 2,
           "horse_name": "ダイチノナポリ",
-          "ai_score": 0.9999999944376663
+          "ai_score": 0.9999999944411142
         },
         {
           "rank": 2,
           "horse_num": 9,
           "horse_name": "バースデイフライト",
-          "ai_score": 0.8528594907449262
+          "ai_score": 0.8529912780483159
         },
         {
           "rank": 3,
           "horse_num": 5,
           "horse_name": "ウィンターガーデン",
-          "ai_score": 0.7779359355747042
+          "ai_score": 0.7781275198203371
         },
         {
           "rank": 4,
           "horse_num": 4,
           "horse_name": "エイシンウィスパー",
-          "ai_score": 0.7342709617687398
+          "ai_score": 0.7345359216525368
         },
         {
           "rank": 5,
-          "horse_num": 1,
-          "horse_name": "オリーボーレン",
-          "ai_score": 0.6616436311032317
+          "horse_num": 3,
+          "horse_name": "サッポロイクコ",
+          "ai_score": 0.6831498143239596
         },
         {
           "rank": 6,
-          "horse_num": 3,
-          "horse_name": "サッポロイクコ",
-          "ai_score": 0.6584324735409838
+          "horse_num": 1,
+          "horse_name": "オリーボーレン",
+          "ai_score": 0.6618875202680323
         },
         {
           "rank": 7,
           "horse_num": 12,
           "horse_name": "ムーンストラック",
-          "ai_score": 0.5444493040794419
+          "ai_score": 0.5449171047722091
         },
         {
           "rank": 8,
           "horse_num": 11,
           "horse_name": "カトマンズゴールド",
-          "ai_score": 0.5108139607929023
+          "ai_score": 0.5112241648571464
         },
         {
           "rank": 9,
           "horse_num": 7,
           "horse_name": "サトノレクタス",
-          "ai_score": 0.5083585035292021
+          "ai_score": 0.5088048639630782
         },
         {
           "rank": 10,
           "horse_num": 10,
           "horse_name": "ノーザンタイタン",
-          "ai_score": 0.5023313970299693
+          "ai_score": 0.49937309222591386
         },
         {
           "rank": 11,
           "horse_num": 13,
           "horse_name": "ストロベリーツリー",
-          "ai_score": 0.492196681960921
+          "ai_score": 0.4928325511232334
         },
         {
           "rank": 12,
           "horse_num": 8,
           "horse_name": "エイカイコバチ",
-          "ai_score": 0.4245341678168672
+          "ai_score": 0.42498769872974423
         },
         {
           "rank": 13,
           "horse_num": 15,
           "horse_name": "リトルスカーレット",
-          "ai_score": 0.31865084527121534
+          "ai_score": 0.3204221668227674
         },
         {
           "rank": 14,
           "horse_num": 16,
           "horse_name": "ワダツミ",
-          "ai_score": 0.2998774602445353
+          "ai_score": 0.3007534005098815
         },
         {
           "rank": 15,
           "horse_num": 14,
           "horse_name": "インテンスゲイズ",
-          "ai_score": 0.22880888586908868
+          "ai_score": 0.24243018618023804
         },
         {
           "rank": 16,
           "horse_num": 17,
           "horse_name": "サウンドファミリエ",
-          "ai_score": 0.12591670210001274
+          "ai_score": 0.12727448829569146
         },
         {
           "rank": 17,
@@ -805,7 +805,7 @@
     },
     {
       "race_date": "2026-12-13",
-      "predicted_at": "08:35:41",
+      "predicted_at": "08:38:39",
       "venue": "中京",
       "race_num": 10,
       "race_title": "犬山特別",
@@ -906,167 +906,167 @@
     },
     {
       "race_date": "2026-12-13",
-      "predicted_at": "08:35:41",
+      "predicted_at": "08:38:39",
       "venue": "中京",
       "race_num": 11,
       "race_title": "知立ステークス",
-      "race_confidence": 1.036385380480548,
+      "race_confidence": 0.9794971121955365,
       "skipped": true,
       "horses": [
         {
           "rank": 1,
-          "horse_num": 8,
-          "horse_name": "ノクナレア",
-          "ai_score": 0.99545306607095
+          "horse_num": 9,
+          "horse_name": "メルトユアハート",
+          "ai_score": 0.9749051110493371
         },
         {
           "rank": 2,
-          "horse_num": 9,
-          "horse_name": "メルトユアハート",
-          "ai_score": 0.9543337850071448
+          "horse_num": 8,
+          "horse_name": "ノクナレア",
+          "ai_score": 0.9701949078776081
         },
         {
           "rank": 3,
           "horse_num": 5,
           "horse_name": "カウンターセブン",
-          "ai_score": 0.8564688078366697
+          "ai_score": 0.9017939784534083
         },
         {
           "rank": 4,
           "horse_num": 11,
           "horse_name": "ヴェサリウス",
-          "ai_score": 0.7582272372774915
+          "ai_score": 0.7767779289546262
         },
         {
           "rank": 5,
           "horse_num": 10,
           "horse_name": "エイプリルインパリ",
-          "ai_score": 0.6570812186871883
+          "ai_score": 0.6106967224463603
         },
         {
           "rank": 6,
           "horse_num": 3,
           "horse_name": "メイショウピース",
-          "ai_score": 0.5948268338135679
+          "ai_score": 0.6084237480585756
         },
         {
           "rank": 7,
           "horse_num": 4,
           "horse_name": "コスモアディラート",
-          "ai_score": 0.3037754517247503
+          "ai_score": 0.3133615858789856
         },
         {
           "rank": 8,
           "horse_num": 1,
           "horse_name": "ルミノメテオール",
-          "ai_score": 0.13079326571651173
+          "ai_score": 0.14288143487829305
         },
         {
           "rank": 9,
           "horse_num": 6,
           "horse_name": "エイムフォーエース",
-          "ai_score": 0.12195818000247975
+          "ai_score": 0.12776397061162797
         },
         {
           "rank": 10,
           "horse_num": 2,
           "horse_name": "トールキン",
-          "ai_score": 0.09178853114377104
+          "ai_score": 0.08745688168693488
         },
         {
           "rank": 11,
           "horse_num": 7,
           "horse_name": "クロナ",
-          "ai_score": 0.05138122787645957
+          "ai_score": 0.05539649758006441
         }
       ]
     },
     {
       "race_date": "2026-12-13",
-      "predicted_at": "08:35:41",
+      "predicted_at": "08:38:39",
       "venue": "中京",
       "race_num": 12,
       "race_title": "3歳以上1勝クラス",
-      "race_confidence": 1.1638000258903658,
+      "race_confidence": 1.1736979431131225,
       "skipped": false,
       "horses": [
         {
           "rank": 1,
           "horse_num": 15,
           "horse_name": "コレオシークエンス",
-          "ai_score": 0.9999999949563039
+          "ai_score": 0.9999999949576206
         },
         {
           "rank": 2,
           "horse_num": 3,
           "horse_name": "スリラーナイト",
-          "ai_score": 0.8361999631960845
+          "ai_score": 0.8263020459262677
         },
         {
           "rank": 3,
           "horse_num": 1,
           "horse_name": "ショウナンマルチ",
-          "ai_score": 0.8103723447383855
+          "ai_score": 0.8102129021193919
         },
         {
           "rank": 4,
           "horse_num": 6,
           "horse_name": "ショウナンダイン",
-          "ai_score": 0.7794155286464058
+          "ai_score": 0.7793365915851274
         },
         {
           "rank": 5,
           "horse_num": 8,
           "horse_name": "アルディスティーノ",
-          "ai_score": 0.7380939950817792
+          "ai_score": 0.7383249260232874
         },
         {
           "rank": 6,
           "horse_num": 2,
           "horse_name": "ホワイトオーキッド",
-          "ai_score": 0.6392390727904039
+          "ai_score": 0.6391643375067689
         },
         {
           "rank": 7,
           "horse_num": 5,
           "horse_name": "ペカリーナ",
-          "ai_score": 0.4271421830282988
+          "ai_score": 0.4265305932867561
         },
         {
           "rank": 8,
           "horse_num": 9,
           "horse_name": "ゴーゴータカシ",
-          "ai_score": 0.405077847148613
+          "ai_score": 0.40501750398590114
         },
         {
           "rank": 9,
           "horse_num": 13,
           "horse_name": "フジサン",
-          "ai_score": 0.25145349873490014
+          "ai_score": 0.2513024239916136
         },
         {
           "rank": 10,
           "horse_num": 10,
           "horse_name": "コスモレッド",
-          "ai_score": 0.20089693373331766
+          "ai_score": 0.20021597513877873
         },
         {
           "rank": 11,
           "horse_num": 12,
           "horse_name": "フェーダーローター",
-          "ai_score": 0.13781016417452924
+          "ai_score": 0.13779796454858337
         },
         {
           "rank": 12,
           "horse_num": 7,
           "horse_name": "オタルグリーン",
-          "ai_score": 0.08049481783601035
+          "ai_score": 0.06437843733370696
         },
         {
           "rank": 13,
           "horse_num": 4,
           "horse_name": "エナジーショット",
-          "ai_score": 0.018707801494898504
+          "ai_score": 0.019652963791547195
         },
         {
           "rank": 14,
@@ -1078,7 +1078,7 @@
     },
     {
       "race_date": "2026-12-13",
-      "predicted_at": "08:35:42",
+      "predicted_at": "08:38:39",
       "venue": "中山",
       "race_num": 1,
       "race_title": "2歳未勝利",
@@ -1101,19 +1101,19 @@
           "rank": 3,
           "horse_num": 9,
           "horse_name": "サザンマキシム",
-          "ai_score": 0.7941783814967559
+          "ai_score": 0.7944582411515091
         },
         {
           "rank": 4,
           "horse_num": 7,
           "horse_name": "コックニー",
-          "ai_score": 0.7295039554244352
+          "ai_score": 0.7259676562424536
         },
         {
           "rank": 5,
           "horse_num": 14,
           "horse_name": "アルビオンライズ",
-          "ai_score": 0.6131759918260354
+          "ai_score": 0.6029543924165733
         },
         {
           "rank": 6,
@@ -1131,7 +1131,7 @@
           "rank": 8,
           "horse_num": 1,
           "horse_name": "カヤドーシュバルツ",
-          "ai_score": 0.506211081294574
+          "ai_score": 0.5087995567611039
         },
         {
           "rank": 9,
@@ -1155,25 +1155,25 @@
           "rank": 12,
           "horse_num": 3,
           "horse_name": "ダイチマイスター",
-          "ai_score": 0.07665080320653896
+          "ai_score": 0.07700805710464023
         },
         {
           "rank": 13,
           "horse_num": 4,
           "horse_name": "アッパレヤ",
-          "ai_score": 0.06650966435735574
+          "ai_score": 0.06699816382836492
         },
         {
           "rank": 14,
           "horse_num": 2,
           "horse_name": "クロスザナイル",
-          "ai_score": 0.03765737181727882
+          "ai_score": 0.04933440200736028
         },
         {
           "rank": 15,
           "horse_num": 16,
           "horse_name": "タワーウマザンマイ",
-          "ai_score": 0.03227423800155253
+          "ai_score": 0.03309260524457704
         },
         {
           "rank": 16,
@@ -1185,114 +1185,114 @@
     },
     {
       "race_date": "2026-12-13",
-      "predicted_at": "08:35:42",
+      "predicted_at": "08:38:39",
       "venue": "中山",
       "race_num": 2,
       "race_title": "2歳未勝利",
-      "race_confidence": 0.9870419068378714,
+      "race_confidence": 0.9873398144606186,
       "skipped": true,
       "horses": [
         {
           "rank": 1,
           "horse_num": 9,
           "horse_name": "ジョワリヴレ",
-          "ai_score": 0.9867740805385927
+          "ai_score": 0.9870583548015016
         },
         {
           "rank": 2,
           "horse_num": 13,
           "horse_name": "アウアリイ",
-          "ai_score": 0.9865026645128165
+          "ai_score": 0.9867732048326595
         },
         {
           "rank": 3,
           "horse_num": 10,
           "horse_name": "ユーサイコー",
-          "ai_score": 0.9498198235399297
+          "ai_score": 0.9507831411352158
         },
         {
           "rank": 4,
           "horse_num": 1,
           "horse_name": "バックトゥザスター",
-          "ai_score": 0.8058535605454433
+          "ai_score": 0.8057156852629833
         },
         {
           "rank": 5,
           "horse_num": 3,
           "horse_name": "レーヴデリオン",
-          "ai_score": 0.7108171544088074
+          "ai_score": 0.7104164568198557
         },
         {
           "rank": 6,
           "horse_num": 8,
           "horse_name": "ノーブルウィナー",
-          "ai_score": 0.6878923714499035
+          "ai_score": 0.6875767430247891
         },
         {
           "rank": 7,
           "horse_num": 7,
           "horse_name": "アルパイングリーン",
-          "ai_score": 0.49725486861719886
+          "ai_score": 0.4965670460691214
         },
         {
           "rank": 8,
           "horse_num": 11,
           "horse_name": "トーセンルルド",
-          "ai_score": 0.39394223166627623
+          "ai_score": 0.39301818442143005
         },
         {
           "rank": 9,
           "horse_num": 14,
           "horse_name": "セイウンイーリス",
-          "ai_score": 0.3319316633111012
+          "ai_score": 0.33079113558490897
         },
         {
           "rank": 10,
           "horse_num": 6,
           "horse_name": "インキタトゥス",
-          "ai_score": 0.318048179566683
+          "ai_score": 0.3169017720521073
         },
         {
           "rank": 11,
           "horse_num": 4,
           "horse_name": "ニシノミチビキ",
-          "ai_score": 0.315075005970546
+          "ai_score": 0.31399994484093513
         },
         {
           "rank": 12,
           "horse_num": 16,
           "horse_name": "フクチャンヨシ",
-          "ai_score": 0.1853520712934468
+          "ai_score": 0.18407753802541513
         },
         {
           "rank": 13,
           "horse_num": 15,
           "horse_name": "エコロヴィータ",
-          "ai_score": 0.1107012566734263
+          "ai_score": 0.10821011718985485
         },
         {
           "rank": 14,
           "horse_num": 5,
           "horse_name": "フレンチネイル",
-          "ai_score": 0.05397298341610435
+          "ai_score": 0.05205115727616996
         },
         {
           "rank": 15,
           "horse_num": 2,
           "horse_name": "ウマッター",
-          "ai_score": 0.015227544976402005
+          "ai_score": 0.013260470487827795
         },
         {
           "rank": 16,
           "horse_num": 12,
           "horse_name": "エバーメテオ",
-          "ai_score": 0.006286102087648299
+          "ai_score": 0.006291520444309894
         }
       ]
     },
     {
       "race_date": "2026-12-13",
-      "predicted_at": "08:35:42",
+      "predicted_at": "08:38:39",
       "venue": "中山",
       "race_num": 3,
       "race_title": "2歳未勝利",
@@ -1399,7 +1399,7 @@
     },
     {
       "race_date": "2026-12-13",
-      "predicted_at": "08:35:42",
+      "predicted_at": "08:38:39",
       "venue": "中山",
       "race_num": 4,
       "race_title": "障害3歳以上未勝利",
@@ -1464,11 +1464,11 @@
     },
     {
       "race_date": "2026-12-13",
-      "predicted_at": "08:35:42",
+      "predicted_at": "08:38:39",
       "venue": "中山",
       "race_num": 7,
       "race_title": "2歳1勝クラス",
-      "race_confidence": 1.3076841588086223,
+      "race_confidence": 1.3081042064801442,
       "skipped": false,
       "horses": [
         {
@@ -1481,7 +1481,7 @@
           "rank": 2,
           "horse_num": 1,
           "horse_name": "ホウオウシュウ",
-          "ai_score": 0.6923158299145733
+          "ai_score": 0.6918957822409988
         },
         {
           "rank": 3,
@@ -1493,43 +1493,43 @@
           "rank": 4,
           "horse_num": 6,
           "horse_name": "モルスリール",
-          "ai_score": 0.6197978997115117
+          "ai_score": 0.6197914862439683
         },
         {
           "rank": 5,
           "horse_num": 9,
           "horse_name": "デミアン",
-          "ai_score": 0.5732437268926635
+          "ai_score": 0.6024559803039354
         },
         {
           "rank": 6,
-          "horse_num": 4,
-          "horse_name": "ガヤーズサムライ",
-          "ai_score": 0.5409089957011085
-        },
-        {
-          "rank": 7,
           "horse_num": 2,
           "horse_name": "ヘイヴァイタヒチ",
           "ai_score": 0.5388782663473831
         },
         {
+          "rank": 7,
+          "horse_num": 4,
+          "horse_name": "ガヤーズサムライ",
+          "ai_score": 0.532647492080933
+        },
+        {
           "rank": 8,
           "horse_num": 15,
           "horse_name": "テンユメノオーロラ",
-          "ai_score": 0.4495939220675888
+          "ai_score": 0.4410911316517064
         },
         {
           "rank": 9,
-          "horse_num": 12,
-          "horse_name": "ベルウッドワタル",
-          "ai_score": 0.40214862896500153
+          "horse_num": 3,
+          "horse_name": "ファブリック",
+          "ai_score": 0.41396660080967057
         },
         {
           "rank": 10,
-          "horse_num": 3,
-          "horse_name": "ファブリック",
-          "ai_score": 0.3699397873006893
+          "horse_num": 12,
+          "horse_name": "ベルウッドワタル",
+          "ai_score": 0.3949965674455927
         },
         {
           "rank": 11,
@@ -1547,13 +1547,13 @@
           "rank": 13,
           "horse_num": 8,
           "horse_name": "テールエメール",
-          "ai_score": 0.17420477780599633
+          "ai_score": 0.16919318371848757
         },
         {
           "rank": 14,
           "horse_num": 14,
           "horse_name": "マイセイバー",
-          "ai_score": 0.05467159595650925
+          "ai_score": 0.05622677865397488
         },
         {
           "rank": 15,
@@ -1565,185 +1565,185 @@
     },
     {
       "race_date": "2026-12-13",
-      "predicted_at": "08:35:42",
+      "predicted_at": "08:38:39",
       "venue": "中山",
       "race_num": 8,
       "race_title": "3歳以上1勝クラス",
-      "race_confidence": 1.0671650507796473,
-      "skipped": true,
+      "race_confidence": 1.1020740769370925,
+      "skipped": false,
       "horses": [
         {
           "rank": 1,
           "horse_num": 7,
           "horse_name": "ターフクリスタル",
-          "ai_score": 0.99999999484793
+          "ai_score": 0.9999999951092383
         },
         {
           "rank": 2,
           "horse_num": 4,
           "horse_name": "トライゴーニック",
-          "ai_score": 0.9328349385701736
+          "ai_score": 0.897925912782164
         },
         {
           "rank": 3,
           "horse_num": 9,
           "horse_name": "アイアムジャイアン",
-          "ai_score": 0.8898631679774635
+          "ai_score": 0.8554173758732788
         },
         {
           "rank": 4,
           "horse_num": 5,
           "horse_name": "スノーディーヴァ",
-          "ai_score": 0.8210431547215521
+          "ai_score": 0.7913029191366171
         },
         {
           "rank": 5,
           "horse_num": 8,
           "horse_name": "ミスターエメラルド",
-          "ai_score": 0.6474662391022407
+          "ai_score": 0.6219013972768905
         },
         {
           "rank": 6,
           "horse_num": 2,
           "horse_name": "ヴァレンティーニ",
-          "ai_score": 0.5792321254875709
+          "ai_score": 0.556884209662512
         },
         {
           "rank": 7,
           "horse_num": 13,
           "horse_name": "サングラント",
-          "ai_score": 0.4928512274336783
+          "ai_score": 0.47559755364673323
         },
         {
           "rank": 8,
           "horse_num": 10,
           "horse_name": "ペネトレイトゴー",
-          "ai_score": 0.35979651609203483
+          "ai_score": 0.3483452564437169
         },
         {
           "rank": 9,
           "horse_num": 1,
           "horse_name": "シャフメラン",
-          "ai_score": 0.27642415372789514
+          "ai_score": 0.26732775806051645
         },
         {
           "rank": 10,
           "horse_num": 12,
           "horse_name": "ウインターブレス",
-          "ai_score": 0.2674308927610465
+          "ai_score": 0.258416981390401
         },
         {
           "rank": 11,
           "horse_num": 3,
           "horse_name": "ゴールドビリーヴ",
-          "ai_score": 0.0469773071410061
+          "ai_score": 0.10563912412002181
         },
         {
           "rank": 12,
           "horse_num": 6,
           "horse_name": "カイトヴィント",
-          "ai_score": 0.045664818230419145
+          "ai_score": 0.03349933064411747
         },
         {
           "rank": 13,
           "horse_num": 11,
           "horse_name": "リアルショット",
-          "ai_score": 0.00023265770969743512
+          "ai_score": 0.00022189242588239173
         }
       ]
     },
     {
       "race_date": "2026-12-13",
-      "predicted_at": "08:35:42",
+      "predicted_at": "08:38:39",
       "venue": "中山",
       "race_num": 9,
       "race_title": "霞ヶ浦特別",
-      "race_confidence": 0.9999976896754554,
+      "race_confidence": 0.9953584765798987,
       "skipped": true,
       "horses": [
         {
           "rank": 1,
           "horse_num": 11,
           "horse_name": "ウェイクフィールド",
-          "ai_score": 0.9772450794782159
+          "ai_score": 0.9749233901340082
         },
         {
           "rank": 2,
           "horse_num": 13,
           "horse_name": "フリーヤ",
-          "ai_score": 0.9539626801343504
+          "ai_score": 0.9539626801411115
         },
         {
           "rank": 3,
           "horse_num": 14,
           "horse_name": "ドッグウッド",
-          "ai_score": 0.8308627346028858
+          "ai_score": 0.8285231078480254
         },
         {
           "rank": 4,
           "horse_num": 9,
           "horse_name": "ワザモノ",
-          "ai_score": 0.747498977892923
+          "ai_score": 0.745318699218766
         },
         {
           "rank": 5,
           "horse_num": 10,
           "horse_name": "ヤマニンガラッシア",
-          "ai_score": 0.7226851280500397
+          "ai_score": 0.7206141653984585
         },
         {
           "rank": 6,
           "horse_num": 5,
           "horse_name": "ウィンターベル",
-          "ai_score": 0.7080495761310349
+          "ai_score": 0.7059726109129415
         },
         {
           "rank": 7,
           "horse_num": 6,
           "horse_name": "カクウチ",
-          "ai_score": 0.6563935061952834
+          "ai_score": 0.6547843633388833
         },
         {
           "rank": 8,
           "horse_num": 4,
           "horse_name": "スワローシチー",
-          "ai_score": 0.5690980451640105
+          "ai_score": 0.5673071795571868
         },
         {
           "rank": 9,
           "horse_num": 8,
           "horse_name": "メランジェ",
-          "ai_score": 0.563062176214027
+          "ai_score": 0.5614262502155744
         },
         {
           "rank": 10,
           "horse_num": 7,
           "horse_name": "ミッドセンチュリー",
-          "ai_score": 0.5001098692030522
+          "ai_score": 0.5026798923045065
         },
         {
           "rank": 11,
           "horse_num": 1,
           "horse_name": "スタニングヴュー",
-          "ai_score": 0.4058228040529604
+          "ai_score": 0.3900223662443872
         },
         {
           "rank": 12,
           "horse_num": 2,
           "horse_name": "マイネルフォルツァ",
-          "ai_score": 0.37977786058707164
+          "ai_score": 0.35016682275477146
         },
         {
           "rank": 13,
           "horse_num": 12,
           "horse_name": "ペッレグリーニ",
-          "ai_score": 0.25883216186746233
+          "ai_score": 0.25792212313095053
         },
         {
           "rank": 14,
           "horse_num": 3,
           "horse_name": "バセリーナ",
-          "ai_score": 0.1548752022929272
+          "ai_score": 0.15368565096692222
         },
         {
           "rank": 15,
@@ -1755,7 +1755,7 @@
     },
     {
       "race_date": "2026-12-13",
-      "predicted_at": "08:35:41",
+      "predicted_at": "08:38:39",
       "venue": "中山",
       "race_num": 10,
       "race_title": "師走ステークス",
@@ -1778,25 +1778,25 @@
           "rank": 3,
           "horse_num": 1,
           "horse_name": "メリークリスマス",
-          "ai_score": 0.7719235825204728
+          "ai_score": 0.7726109714844872
         },
         {
           "rank": 4,
           "horse_num": 12,
           "horse_name": "レディーフランシス",
-          "ai_score": 0.6349576718826092
+          "ai_score": 0.6366766766048744
         },
         {
           "rank": 5,
           "horse_num": 8,
           "horse_name": "ワイドブリザード",
-          "ai_score": 0.4942177382120671
+          "ai_score": 0.4941529203730812
         },
         {
           "rank": 6,
           "horse_num": 4,
           "horse_name": "ピカピカサンダー",
-          "ai_score": 0.44677649621076393
+          "ai_score": 0.4469739234478125
         },
         {
           "rank": 7,
@@ -1826,31 +1826,31 @@
           "rank": 11,
           "horse_num": 7,
           "horse_name": "リビアングラス",
-          "ai_score": 0.2739203582762178
+          "ai_score": 0.2741280188075546
         },
         {
           "rank": 12,
           "horse_num": 15,
           "horse_name": "オーケーバーディー",
-          "ai_score": 0.25847057000614965
+          "ai_score": 0.2563439340688672
         },
         {
           "rank": 13,
           "horse_num": 6,
           "horse_name": "スナークラファエロ",
-          "ai_score": 0.24133588636389705
+          "ai_score": 0.24132853431989965
         },
         {
           "rank": 14,
           "horse_num": 14,
           "horse_name": "ヒルノハンブルク",
-          "ai_score": 0.20529017400638253
+          "ai_score": 0.21021990923042333
         },
         {
           "rank": 15,
           "horse_num": 5,
           "horse_name": "ピュアキアン",
-          "ai_score": 0.11859668981362635
+          "ai_score": 0.11020578648522668
         },
         {
           "rank": 16,
@@ -1862,102 +1862,102 @@
     },
     {
       "race_date": "2026-12-13",
-      "predicted_at": "08:35:41",
+      "predicted_at": "08:38:39",
       "venue": "中山",
       "race_num": 11,
       "race_title": "カペラステークス",
-      "race_confidence": 1.2580418708171441,
+      "race_confidence": 1.2574910951541418,
       "skipped": false,
       "horses": [
         {
           "rank": 1,
           "horse_num": 3,
           "horse_name": "ドラゴンウェルズ",
-          "ai_score": 0.9999999949377182
+          "ai_score": 0.9999999949546788
         },
         {
           "rank": 2,
           "horse_num": 14,
           "horse_name": "ベストグリーン",
-          "ai_score": 0.7419581177520115
+          "ai_score": 0.7425088934560905
         },
         {
           "rank": 3,
           "horse_num": 10,
           "horse_name": "エコロレーヴ",
-          "ai_score": 0.7305002179531996
+          "ai_score": 0.7310647064658559
         },
         {
           "rank": 4,
           "horse_num": 9,
           "horse_name": "マーゴットゲイン",
-          "ai_score": 0.7279976967481293
+          "ai_score": 0.7285676065271339
         },
         {
           "rank": 5,
           "horse_num": 8,
           "horse_name": "ヤマニンチェルキ",
-          "ai_score": 0.5256942407453644
+          "ai_score": 0.5267509558470258
         },
         {
           "rank": 6,
           "horse_num": 16,
           "horse_name": "ドンアミティエ",
-          "ai_score": 0.5058394606502158
+          "ai_score": 0.506859381714064
         },
         {
           "rank": 7,
           "horse_num": 11,
           "horse_name": "インビンシブルパパ",
-          "ai_score": 0.4218192347118686
+          "ai_score": 0.4229991543167941
         },
         {
           "rank": 8,
           "horse_num": 5,
           "horse_name": "ガビーズシスター",
-          "ai_score": 0.39770376391659584
+          "ai_score": 0.3988650033810175
         },
         {
           "rank": 9,
           "horse_num": 6,
           "horse_name": "ジョーローリット",
-          "ai_score": 0.31946030706944767
+          "ai_score": 0.3261695575309474
         },
         {
           "rank": 10,
           "horse_num": 13,
           "horse_name": "モンドプリューム",
-          "ai_score": 0.24493632220351547
+          "ai_score": 0.24645335150183798
         },
         {
           "rank": 11,
           "horse_num": 2,
           "horse_name": "サンライズアムール",
-          "ai_score": 0.23413997735222714
+          "ai_score": 0.23564216200936916
         },
         {
           "rank": 12,
           "horse_num": 4,
           "horse_name": "クラスペディア",
-          "ai_score": 0.13366073759651928
+          "ai_score": 0.14266211147501104
         },
         {
           "rank": 13,
           "horse_num": 12,
           "horse_name": "クロジシジョー",
-          "ai_score": 0.11166797962082249
+          "ai_score": 0.11344279379124456
         },
         {
           "rank": 14,
           "horse_num": 7,
           "horse_name": "ブレーザー",
-          "ai_score": 0.10533754529785337
+          "ai_score": 0.10711373916498061
         },
         {
           "rank": 15,
           "horse_num": 1,
           "horse_name": "ナムラフランク",
-          "ai_score": 0.021900238987670313
+          "ai_score": 0.02384419615263998
         },
         {
           "rank": 16,
@@ -1969,7 +1969,7 @@
     },
     {
       "race_date": "2026-12-13",
-      "predicted_at": "08:35:42",
+      "predicted_at": "08:38:39",
       "venue": "中山",
       "race_num": 12,
       "race_title": "3歳以上1勝クラス",
@@ -1992,19 +1992,19 @@
           "rank": 3,
           "horse_num": 13,
           "horse_name": "マカレイ",
-          "ai_score": 0.885674730738046
+          "ai_score": 0.8847799819080167
         },
         {
           "rank": 4,
           "horse_num": 6,
           "horse_name": "リスレジャンデール",
-          "ai_score": 0.8515473468945262
+          "ai_score": 0.8508756187508464
         },
         {
           "rank": 5,
           "horse_num": 10,
           "horse_name": "ゴバド",
-          "ai_score": 0.7220358327766653
+          "ai_score": 0.7265609489579233
         },
         {
           "rank": 6,
@@ -2022,13 +2022,13 @@
           "rank": 8,
           "horse_num": 3,
           "horse_name": "ダイユウアレグロ",
-          "ai_score": 0.5394918497196478
+          "ai_score": 0.5430386125187369
         },
         {
           "rank": 9,
           "horse_num": 2,
           "horse_name": "トレベルオール",
-          "ai_score": 0.5132718045033735
+          "ai_score": 0.5135918045948279
         },
         {
           "rank": 10,
@@ -2040,31 +2040,31 @@
           "rank": 11,
           "horse_num": 15,
           "horse_name": "ポポラヴィスタ",
-          "ai_score": 0.386435824815989
+          "ai_score": 0.4311062269078188
         },
         {
           "rank": 12,
           "horse_num": 7,
           "horse_name": "アレクレア",
-          "ai_score": 0.3536431068457784
+          "ai_score": 0.3536279088127139
         },
         {
           "rank": 13,
           "horse_num": 16,
           "horse_name": "シックスパック",
-          "ai_score": 0.32701603869232126
+          "ai_score": 0.3269936312712789
         },
         {
           "rank": 14,
           "horse_num": 9,
           "horse_name": "クモヒトツナイ",
-          "ai_score": 0.12163262317891134
+          "ai_score": 0.12032361832515283
         },
         {
           "rank": 15,
           "horse_num": 11,
           "horse_name": "ドゥーニ",
-          "ai_score": 0.045955572533769584
+          "ai_score": 0.04535382222991214
         },
         {
           "rank": 16,
@@ -2076,159 +2076,159 @@
     },
     {
       "race_date": "2026-12-13",
-      "predicted_at": "08:35:42",
+      "predicted_at": "08:38:39",
       "venue": "阪神",
       "race_num": 1,
       "race_title": "2歳未勝利",
-      "race_confidence": 1.0684190191614709,
+      "race_confidence": 1.0682795308176718,
       "skipped": true,
       "horses": [
         {
           "rank": 1,
           "horse_num": 10,
           "horse_name": "ドミナント",
-          "ai_score": 0.999999995531622
+          "ai_score": 0.9999999955118746
         },
         {
           "rank": 2,
           "horse_num": 1,
           "horse_name": "メイショウアンブル",
-          "ai_score": 0.931580971596051
+          "ai_score": 0.9317204598996301
         },
         {
           "rank": 3,
           "horse_num": 7,
           "horse_name": "アンジュエール",
-          "ai_score": 0.8439932959551428
+          "ai_score": 0.8440814732038349
         },
         {
           "rank": 4,
           "horse_num": 8,
           "horse_name": "オンアロール",
-          "ai_score": 0.5311419498011375
+          "ai_score": 0.5309115020162113
         },
         {
           "rank": 5,
           "horse_num": 3,
           "horse_name": "フラジオレット",
-          "ai_score": 0.5054924639467376
+          "ai_score": 0.5057714892688912
         },
         {
           "rank": 6,
           "horse_num": 2,
           "horse_name": "タマモウララカ",
-          "ai_score": 0.35633006300000414
+          "ai_score": 0.3557823953270507
         },
         {
           "rank": 7,
           "horse_num": 4,
           "horse_name": "キミチャン",
-          "ai_score": 0.2616976198415953
+          "ai_score": 0.25797737973609425
         },
         {
           "rank": 8,
           "horse_num": 5,
           "horse_name": "ルーディン",
-          "ai_score": 0.21935970560999843
+          "ai_score": 0.21940089342125538
         },
         {
           "rank": 9,
           "horse_num": 6,
           "horse_name": "クインズローマ",
-          "ai_score": 0.17236393313925694
+          "ai_score": 0.17293047499424483
         },
         {
           "rank": 10,
           "horse_num": 9,
           "horse_name": "フライトレディ",
-          "ai_score": 0.02275770424827844
+          "ai_score": 0.0272197296457109
         },
         {
           "rank": 11,
           "horse_num": 11,
           "horse_name": "バンブトンウーノ",
-          "ai_score": 0.0018503226257438091
+          "ai_score": 0.0020415969584422385
         }
       ]
     },
     {
       "race_date": "2026-12-13",
-      "predicted_at": "08:35:42",
+      "predicted_at": "08:38:39",
       "venue": "阪神",
       "race_num": 2,
       "race_title": "2歳未勝利",
-      "race_confidence": 1.1020939214309937,
+      "race_confidence": 1.1035255697203301,
       "skipped": true,
       "horses": [
         {
           "rank": 1,
           "horse_num": 7,
           "horse_name": "ボーオーブ",
-          "ai_score": 0.9999999946829781
+          "ai_score": 0.9999999946605097
         },
         {
           "rank": 2,
           "horse_num": 6,
           "horse_name": "ノーマンデー",
-          "ai_score": 0.897906067392127
+          "ai_score": 0.8964744190479156
         },
         {
           "rank": 3,
           "horse_num": 3,
           "horse_name": "ブルーコメット",
-          "ai_score": 0.7393547899427361
+          "ai_score": 0.7356180596135594
         },
         {
           "rank": 4,
           "horse_num": 10,
           "horse_name": "パンプルネル",
-          "ai_score": 0.5953192602058913
+          "ai_score": 0.5653077626472688
         },
         {
           "rank": 5,
           "horse_num": 9,
           "horse_name": "チャンピオンリング",
-          "ai_score": 0.3089374829997237
+          "ai_score": 0.2994660693298235
         },
         {
           "rank": 6,
           "horse_num": 8,
           "horse_name": "ジェリーロラム",
-          "ai_score": 0.25080127103643307
+          "ai_score": 0.23974960676932325
         },
         {
           "rank": 7,
           "horse_num": 5,
           "horse_name": "サンライズテンカ",
-          "ai_score": 0.16583970096409664
+          "ai_score": 0.15390673772740476
         },
         {
           "rank": 8,
           "horse_num": 2,
           "horse_name": "ミラクルバローズ",
-          "ai_score": 0.1657052261646629
+          "ai_score": 0.15325204809627568
         },
         {
           "rank": 9,
           "horse_num": 1,
           "horse_name": "オミゴト",
-          "ai_score": 0.03557642989836344
+          "ai_score": 0.0416419511701826
         },
         {
           "rank": 10,
           "horse_num": 4,
           "horse_name": "レイセツ",
-          "ai_score": 0.025836528099893143
+          "ai_score": 0.012324656654662492
         }
       ]
     },
     {
       "race_date": "2026-12-13",
-      "predicted_at": "08:35:42",
+      "predicted_at": "08:38:39",
       "venue": "阪神",
       "race_num": 3,
       "race_title": "2歳未勝利",
-      "race_confidence": 1.36968427487599,
+      "race_confidence": 1.3641187042036682,
       "skipped": false,
       "horses": [
         {
@@ -2241,7 +2241,7 @@
           "rank": 2,
           "horse_num": 6,
           "horse_name": "ユイノキャッツアイ",
-          "ai_score": 0.6303157159470977
+          "ai_score": 0.635881286640973
         },
         {
           "rank": 3,
@@ -2259,31 +2259,31 @@
           "rank": 5,
           "horse_num": 9,
           "horse_name": "ミルトサクセス",
-          "ai_score": 0.4049703423306268
+          "ai_score": 0.40502752227043937
         },
         {
           "rank": 6,
           "horse_num": 5,
           "horse_name": "ダディーズレガリア",
-          "ai_score": 0.36363753081098243
+          "ai_score": 0.3597241294758535
         },
         {
           "rank": 7,
           "horse_num": 11,
           "horse_name": "プッシュバーン",
-          "ai_score": 0.3031309969831849
+          "ai_score": 0.30311474471717387
         },
         {
           "rank": 8,
           "horse_num": 1,
           "horse_name": "ウィリーウィリー",
-          "ai_score": 0.23910593839131541
+          "ai_score": 0.23568073301821124
         },
         {
           "rank": 9,
           "horse_num": 4,
           "horse_name": "ノヴァカーラ",
-          "ai_score": 0.19351973059337746
+          "ai_score": 0.19350650820691573
         },
         {
           "rank": 10,
@@ -2295,19 +2295,19 @@
           "rank": 11,
           "horse_num": 10,
           "horse_name": "ショウサンキング",
-          "ai_score": 0.11539041796497905
+          "ai_score": 0.11253188097678697
         },
         {
           "rank": 12,
-          "horse_num": 14,
-          "horse_name": "ドウケシ",
-          "ai_score": 0.091594014577273
-        },
-        {
-          "rank": 13,
           "horse_num": 8,
           "horse_name": "エッセンシャルサン",
           "ai_score": 0.08826437118644853
+        },
+        {
+          "rank": 13,
+          "horse_num": 14,
+          "horse_name": "ドウケシ",
+          "ai_score": 0.0875633844067607
         },
         {
           "rank": 14,
@@ -2319,72 +2319,72 @@
     },
     {
       "race_date": "2026-12-13",
-      "predicted_at": "08:35:42",
+      "predicted_at": "08:38:39",
       "venue": "阪神",
       "race_num": 4,
       "race_title": "2歳未勝利",
-      "race_confidence": 1.2255624718167206,
+      "race_confidence": 1.2256854186771358,
       "skipped": false,
       "horses": [
         {
           "rank": 1,
           "horse_num": 2,
           "horse_name": "ノイエルング",
-          "ai_score": 0.99999999578244
+          "ai_score": 0.9999999957812314
         },
         {
           "rank": 2,
           "horse_num": 11,
           "horse_name": "ダノンデスティニー",
-          "ai_score": 0.7744375187968361
+          "ai_score": 0.7743145719332126
         },
         {
           "rank": 3,
           "horse_num": 6,
           "horse_name": "ヒロノリホープ",
-          "ai_score": 0.6211008036184079
+          "ai_score": 0.6209030041308531
         },
         {
           "rank": 4,
           "horse_num": 8,
           "horse_name": "ブブカ",
-          "ai_score": 0.37690895351294934
+          "ai_score": 0.37660507476371147
         },
         {
           "rank": 5,
           "horse_num": 1,
           "horse_name": "ウンメイ",
-          "ai_score": 0.3692121942942895
+          "ai_score": 0.3690725588757888
         },
         {
           "rank": 6,
           "horse_num": 7,
           "horse_name": "マサノブルスカイ",
-          "ai_score": 0.21271370938026213
+          "ai_score": 0.21225770995031587
         },
         {
           "rank": 7,
           "horse_num": 10,
           "horse_name": "ノトコンゴウ",
-          "ai_score": 0.16129101909076818
+          "ai_score": 0.1608040417554816
         },
         {
           "rank": 8,
           "horse_num": 3,
           "horse_name": "ノブチャン",
-          "ai_score": 0.08499797525481086
+          "ai_score": 0.08445388044767145
         },
         {
           "rank": 9,
           "horse_num": 5,
           "horse_name": "メイプルルビー",
-          "ai_score": 0.06380584181143373
+          "ai_score": 0.06307057722016861
         },
         {
           "rank": 10,
           "horse_num": 4,
           "horse_name": "サチノリボーン",
-          "ai_score": 0.04421242384934659
+          "ai_score": 0.04363776636094726
         },
         {
           "rank": 11,
@@ -2396,7 +2396,7 @@
     },
     {
       "race_date": "2026-12-13",
-      "predicted_at": "08:35:42",
+      "predicted_at": "08:38:39",
       "venue": "阪神",
       "race_num": 7,
       "race_title": "3歳以上1勝クラス",
@@ -2431,13 +2431,13 @@
           "rank": 5,
           "horse_num": 17,
           "horse_name": "パラディオン",
-          "ai_score": 0.7945438710015772
+          "ai_score": 0.8015534484657251
         },
         {
           "rank": 6,
           "horse_num": 13,
           "horse_name": "エイズルブルーム",
-          "ai_score": 0.7192967275716624
+          "ai_score": 0.7158170097626929
         },
         {
           "rank": 7,
@@ -2455,7 +2455,7 @@
           "rank": 9,
           "horse_num": 9,
           "horse_name": "ゴールドブレス",
-          "ai_score": 0.5657385466146356
+          "ai_score": 0.5655899164886192
         },
         {
           "rank": 10,
@@ -2467,19 +2467,19 @@
           "rank": 11,
           "horse_num": 10,
           "horse_name": "ミルトベスト",
-          "ai_score": 0.36607703542420894
+          "ai_score": 0.36318142215180166
         },
         {
           "rank": 12,
           "horse_num": 8,
           "horse_name": "ジーティーシップ",
-          "ai_score": 0.3233497901730142
+          "ai_score": 0.31956406367321105
         },
         {
           "rank": 13,
           "horse_num": 1,
           "horse_name": "フレイムスター",
-          "ai_score": 0.21778617259287472
+          "ai_score": 0.21775323471995142
         },
         {
           "rank": 14,
@@ -2491,13 +2491,13 @@
           "rank": 15,
           "horse_num": 3,
           "horse_name": "ドラリズム",
-          "ai_score": 0.1260963131567212
+          "ai_score": 0.12377708533889842
         },
         {
           "rank": 16,
           "horse_num": 15,
           "horse_name": "マサハヤモーブ",
-          "ai_score": 0.10205625865699382
+          "ai_score": 0.1019565343322385
         },
         {
           "rank": 17,
@@ -2509,179 +2509,179 @@
     },
     {
       "race_date": "2026-12-13",
-      "predicted_at": "08:35:42",
+      "predicted_at": "08:38:39",
       "venue": "阪神",
       "race_num": 8,
       "race_title": "3歳以上2勝クラス",
-      "race_confidence": 1.0459530938964399,
+      "race_confidence": 1.0459128572699408,
       "skipped": true,
       "horses": [
         {
           "rank": 1,
           "horse_num": 15,
           "horse_name": "ダノンステート",
-          "ai_score": 0.9999999944429429
+          "ai_score": 0.9999999943942623
         },
         {
           "rank": 2,
           "horse_num": 13,
           "horse_name": "ゼロヴィジビリティ",
-          "ai_score": 0.9540468947340818
+          "ai_score": 0.9540871312612085
         },
         {
           "rank": 3,
           "horse_num": 2,
           "horse_name": "ゴールドアーチ",
-          "ai_score": 0.7427712301218605
+          "ai_score": 0.7385551002410705
         },
         {
           "rank": 4,
           "horse_num": 14,
           "horse_name": "ミライテーラー",
-          "ai_score": 0.636628948983548
+          "ai_score": 0.635386057955362
         },
         {
           "rank": 5,
           "horse_num": 5,
           "horse_name": "ゼファーテソーロ",
-          "ai_score": 0.6004879923435658
+          "ai_score": 0.5989949372843242
         },
         {
           "rank": 6,
           "horse_num": 8,
           "horse_name": "レッドレベンディス",
-          "ai_score": 0.5742010124248588
+          "ai_score": 0.5579240573367077
         },
         {
           "rank": 7,
           "horse_num": 3,
           "horse_name": "オプティモ",
-          "ai_score": 0.5392897549542867
+          "ai_score": 0.5487473217043233
         },
         {
           "rank": 8,
           "horse_num": 6,
           "horse_name": "ナムラモモ",
-          "ai_score": 0.4802794363544925
+          "ai_score": 0.47843068075714495
         },
         {
           "rank": 9,
           "horse_num": 9,
           "horse_name": "フェアリーライズ",
-          "ai_score": 0.47462085836133566
+          "ai_score": 0.46453929650317455
         },
         {
           "rank": 10,
           "horse_num": 12,
           "horse_name": "マキシマムビスタ",
-          "ai_score": 0.39189794189970567
+          "ai_score": 0.3895278764196479
         },
         {
           "rank": 11,
           "horse_num": 11,
           "horse_name": "ペルセポネ",
-          "ai_score": 0.3328495892305512
+          "ai_score": 0.3232051675545766
         },
         {
           "rank": 12,
           "horse_num": 4,
           "horse_name": "オコタンペ",
-          "ai_score": 0.2892152985636873
+          "ai_score": 0.28650454720766366
         },
         {
           "rank": 13,
           "horse_num": 16,
           "horse_name": "ヴェントインコーダ",
-          "ai_score": 0.2013905858980629
+          "ai_score": 0.19861025671951751
         },
         {
           "rank": 14,
           "horse_num": 10,
           "horse_name": "キングクー",
-          "ai_score": 0.05315586926458388
+          "ai_score": 0.15544700641843556
         },
         {
           "rank": 15,
           "horse_num": 7,
           "horse_name": "エスカレイト",
-          "ai_score": 0.04653778608913826
+          "ai_score": 0.04249946327768395
         },
         {
           "rank": 16,
           "horse_num": 1,
           "horse_name": "ショウナンラリー",
-          "ai_score": 0.0035519832371703774
+          "ai_score": 0.0
         }
       ]
     },
     {
       "race_date": "2026-12-13",
-      "predicted_at": "08:35:42",
+      "predicted_at": "08:38:39",
       "venue": "阪神",
       "race_num": 9,
       "race_title": "オリオンステークス",
-      "race_confidence": 1.0109103334801115,
+      "race_confidence": 1.0075867223943291,
       "skipped": true,
       "horses": [
         {
           "rank": 1,
           "horse_num": 1,
           "horse_name": "チェルヴァーラ",
-          "ai_score": 0.9993222475929305
+          "ai_score": 0.998463215881447
         },
         {
           "rank": 2,
           "horse_num": 6,
           "horse_name": "ブラックオリンピア",
-          "ai_score": 0.9877263025260682
+          "ai_score": 0.9893256669284515
         },
         {
           "rank": 3,
-          "horse_num": 9,
-          "horse_name": "サダムオプシス",
-          "ai_score": 0.36129601162381175
+          "horse_num": 4,
+          "horse_name": "サトノソティラス",
+          "ai_score": 0.34872117974497785
         },
         {
           "rank": 4,
-          "horse_num": 4,
-          "horse_name": "サトノソティラス",
-          "ai_score": 0.3421605251297774
+          "horse_num": 9,
+          "horse_name": "サダムオプシス",
+          "ai_score": 0.34811990750106414
         },
         {
           "rank": 5,
           "horse_num": 2,
           "horse_name": "ショウナンサムデイ",
-          "ai_score": 0.32962243266924723
+          "ai_score": 0.3365913830093971
         },
         {
           "rank": 6,
           "horse_num": 8,
           "horse_name": "ボンドロア",
-          "ai_score": 0.16688609643342445
+          "ai_score": 0.16797282972301583
         },
         {
           "rank": 7,
           "horse_num": 3,
           "horse_name": "キントリヒ",
-          "ai_score": 0.11313187387929576
+          "ai_score": 0.12352803809333601
         },
         {
           "rank": 8,
           "horse_num": 5,
           "horse_name": "カエルム",
-          "ai_score": 0.07291803537190245
+          "ai_score": 0.08231217146612683
         },
         {
           "rank": 9,
           "horse_num": 7,
           "horse_name": "ピンクジン",
-          "ai_score": 0.02440960707455722
+          "ai_score": 0.014268245100278439
         }
       ]
     },
     {
       "race_date": "2026-12-13",
-      "predicted_at": "08:35:42",
+      "predicted_at": "08:38:39",
       "venue": "阪神",
       "race_num": 10,
       "race_title": "灘ステークス",
@@ -2710,7 +2710,7 @@
           "rank": 4,
           "horse_num": 4,
           "horse_name": "ダンツシタン",
-          "ai_score": 0.6973222203688065
+          "ai_score": 0.6971897352109107
         },
         {
           "rank": 5,
@@ -2722,7 +2722,7 @@
           "rank": 6,
           "horse_num": 6,
           "horse_name": "レヴァンテシチー",
-          "ai_score": 0.5138451412420039
+          "ai_score": 0.5135848339302264
         },
         {
           "rank": 7,
@@ -2734,13 +2734,13 @@
           "rank": 8,
           "horse_num": 1,
           "horse_name": "スピードリッチ",
-          "ai_score": 0.3757378115474686
+          "ai_score": 0.3352305272979981
         },
         {
           "rank": 9,
           "horse_num": 3,
           "horse_name": "インジケーター",
-          "ai_score": 0.2388449181160719
+          "ai_score": 0.23329768232083561
         },
         {
           "rank": 10,
@@ -2764,114 +2764,114 @@
     },
     {
       "race_date": "2026-12-13",
-      "predicted_at": "08:35:42",
+      "predicted_at": "08:38:39",
       "venue": "阪神",
       "race_num": 11,
       "race_title": "阪神ジュベナイルフィリーズ",
-      "race_confidence": 1.0502186312487496,
+      "race_confidence": 1.0638789514038764,
       "skipped": true,
       "horses": [
         {
           "rank": 1,
           "horse_num": 1,
           "horse_name": "ジーティーマイカ",
-          "ai_score": 0.9999999957698723
+          "ai_score": 0.9999999957698512
         },
         {
           "rank": 2,
           "horse_num": 9,
           "horse_name": "プルヴィナル",
-          "ai_score": 0.9497813600785637
+          "ai_score": 0.9361210398656086
         },
         {
           "rank": 3,
           "horse_num": 7,
           "horse_name": "ルークウォーム",
-          "ai_score": 0.689277385520799
+          "ai_score": 0.689274501855239
         },
         {
           "rank": 4,
           "horse_num": 17,
           "horse_name": "シティオブドリーム",
-          "ai_score": 0.6006526599332092
+          "ai_score": 0.6006480208342001
         },
         {
           "rank": 5,
           "horse_num": 12,
           "horse_name": "リサナウト",
-          "ai_score": 0.5652631753594606
+          "ai_score": 0.5652588852587828
         },
         {
           "rank": 6,
           "horse_num": 3,
           "horse_name": "ローズサルーテ",
-          "ai_score": 0.5009747141307309
+          "ai_score": 0.5009701549172374
         },
         {
           "rank": 7,
           "horse_num": 13,
           "horse_name": "フェリチタ",
-          "ai_score": 0.45652912019964637
+          "ai_score": 0.45655094051833583
         },
         {
           "rank": 8,
           "horse_num": 5,
           "horse_name": "シルバーウィル",
-          "ai_score": 0.4522418452735924
+          "ai_score": 0.4522360376130234
         },
         {
           "rank": 9,
           "horse_num": 16,
           "horse_name": "ビップヴィーナス",
-          "ai_score": 0.22871466247674307
+          "ai_score": 0.22843493572531856
         },
         {
           "rank": 10,
           "horse_num": 6,
           "horse_name": "レイクイーン",
-          "ai_score": 0.2216135198455791
+          "ai_score": 0.22160546535051054
         },
         {
           "rank": 11,
           "horse_num": 15,
           "horse_name": "ラムラベイ",
-          "ai_score": 0.21507598008264092
+          "ai_score": 0.21506736372684818
         },
         {
           "rank": 12,
           "horse_num": 18,
           "horse_name": "ワンダフルワールド",
-          "ai_score": 0.20931730768404785
+          "ai_score": 0.20930852552938262
         },
         {
           "rank": 13,
           "horse_num": 8,
           "horse_name": "イモージェン",
-          "ai_score": 0.18452090861968803
+          "ai_score": 0.18451167388400516
         },
         {
           "rank": 14,
           "horse_num": 14,
           "horse_name": "コスモハナミズキ",
-          "ai_score": 0.1355515814706038
+          "ai_score": 0.13554136543316758
         },
         {
           "rank": 15,
           "horse_num": 4,
           "horse_name": "タンタフェリチア",
-          "ai_score": 0.11451016658935707
+          "ai_score": 0.11445573249960907
         },
         {
           "rank": 16,
           "horse_num": 2,
           "horse_name": "ラプチュラス",
-          "ai_score": 0.09382819162388155
+          "ai_score": 0.09381802403205951
         },
         {
           "rank": 17,
           "horse_num": 11,
           "horse_name": "サルーミアモール",
-          "ai_score": 0.04701525767235689
+          "ai_score": 0.04700934378354038
         },
         {
           "rank": 18,
@@ -2883,7 +2883,7 @@
     },
     {
       "race_date": "2026-12-13",
-      "predicted_at": "08:35:42",
+      "predicted_at": "08:38:39",
       "venue": "阪神",
       "race_num": 12,
       "race_title": "甲東特別",
@@ -2906,7 +2906,7 @@
           "rank": 3,
           "horse_num": 5,
           "horse_name": "コルテオソレイユ",
-          "ai_score": 0.8948615012179654
+          "ai_score": 0.886272000441041
         },
         {
           "rank": 4,
@@ -2930,7 +2930,7 @@
           "rank": 7,
           "horse_num": 1,
           "horse_name": "メイショウミリオレ",
-          "ai_score": 0.39613353769349263
+          "ai_score": 0.37403722407225576
         },
         {
           "rank": 8,
@@ -2942,7 +2942,7 @@
           "rank": 9,
           "horse_num": 10,
           "horse_name": "タナブイハチターボ",
-          "ai_score": 0.3095162802217584
+          "ai_score": 0.2936149845427691
         },
         {
           "rank": 10,
