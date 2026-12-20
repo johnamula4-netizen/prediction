@@ -1162,7 +1162,7 @@
     },
     {
       "race_date": "2026-12-20",
-      "predicted_at": "15:28:35",
+      "predicted_at": "15:34:54",
       "venue": "中京",
       "race_num": 12,
       "race_title": "尾張特別",
@@ -2303,108 +2303,108 @@
     },
     {
       "race_date": "2026-12-20",
-      "predicted_at": "15:28:35",
+      "predicted_at": "15:34:54",
       "venue": "中山",
       "race_num": 12,
       "race_title": "3歳以上2勝クラス",
-      "race_confidence": 1.1062747312575565,
+      "race_confidence": 1.112962292995786,
       "skipped": false,
       "horses": [
         {
           "rank": 1,
           "horse_num": 12,
           "horse_name": "ジーネキング",
-          "ai_score": 0.999999998754899
+          "ai_score": 0.999999998750889
         },
         {
           "rank": 2,
           "horse_num": 0,
           "horse_name": "アルバンヌ",
-          "ai_score": 0.8937252661199186
+          "ai_score": 0.8870377043648895
         },
         {
           "rank": 3,
-          "horse_num": 14,
-          "horse_name": "ダノンプレサージュ",
-          "ai_score": 0.8617272669922765
+          "horse_num": 1,
+          "horse_name": "ルールザウェイヴ",
+          "ai_score": 0.8362281026560939
         },
         {
           "rank": 4,
           "horse_num": 3,
           "horse_name": "イヌボウノウタゴエ",
-          "ai_score": 0.8411833027722478
+          "ai_score": 0.8286645155822179
         },
         {
           "rank": 5,
-          "horse_num": 1,
-          "horse_name": "ルールザウェイヴ",
-          "ai_score": 0.8306731778715062
+          "horse_num": 14,
+          "horse_name": "ダノンプレサージュ",
+          "ai_score": 0.7932198885270065
         },
         {
           "rank": 6,
           "horse_num": 9,
           "horse_name": "レッドレナート",
-          "ai_score": 0.6411896280781431
+          "ai_score": 0.6524693098293344
         },
         {
           "rank": 7,
           "horse_num": 11,
           "horse_name": "ソニックライン",
-          "ai_score": 0.6323256766844019
+          "ai_score": 0.6481944355985048
         },
         {
           "rank": 8,
-          "horse_num": 6,
-          "horse_name": "コスモキャバリエ",
-          "ai_score": 0.5868758086007154
+          "horse_num": 10,
+          "horse_name": "ウインイザナミ",
+          "ai_score": 0.5678781481691176
         },
         {
           "rank": 9,
-          "horse_num": 10,
-          "horse_name": "ウインイザナミ",
-          "ai_score": 0.5460671651100037
+          "horse_num": 15,
+          "horse_name": "パワースナッチ",
+          "ai_score": 0.5292840787040791
         },
         {
           "rank": 10,
-          "horse_num": 15,
-          "horse_name": "パワースナッチ",
-          "ai_score": 0.5257907583423558
+          "horse_num": 6,
+          "horse_name": "コスモキャバリエ",
+          "ai_score": 0.5262954554441198
         },
         {
           "rank": 11,
           "horse_num": 5,
           "horse_name": "スマイルカーブ",
-          "ai_score": 0.39083085009853474
+          "ai_score": 0.39625282923616856
         },
         {
           "rank": 12,
           "horse_num": 16,
           "horse_name": "フミサウンド",
-          "ai_score": 0.23205815987832817
+          "ai_score": 0.2353229615332481
         },
         {
           "rank": 13,
           "horse_num": 8,
           "horse_name": "ツルマウカタチ",
-          "ai_score": 0.18117938614234647
+          "ai_score": 0.1790845460629854
         },
         {
           "rank": 14,
           "horse_num": 7,
           "horse_name": "ブライティアダイヤ",
-          "ai_score": 0.052613717895146406
+          "ai_score": 0.0917121186613587
         },
         {
           "rank": 15,
-          "horse_num": 13,
-          "horse_name": "コスモオピニオン",
-          "ai_score": 0.012670474363102268
+          "horse_num": 4,
+          "horse_name": "エイヨーアメジスト",
+          "ai_score": 0.013413709334453811
         },
         {
           "rank": 16,
-          "horse_num": 4,
-          "horse_name": "エイヨーアメジスト",
-          "ai_score": 0.012175269501763522
+          "horse_num": 13,
+          "horse_name": "コスモオピニオン",
+          "ai_score": 0.007789240446662688
         }
       ]
     },
@@ -3300,7 +3300,7 @@
     },
     {
       "race_date": "2026-12-20",
-      "predicted_at": "15:28:35",
+      "predicted_at": "15:34:54",
       "venue": "阪神",
       "race_num": 11,
       "race_title": "朝日杯フューチュリティステークス",
