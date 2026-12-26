@@ -3,7 +3,7 @@
   "predictions": [
     {
       "race_date": "2026-12-26",
-      "predicted_at": "09:28:33",
+      "predicted_at": "09:34:28",
       "venue": "中山",
       "race_num": 1,
       "race_title": "2歳未勝利",
@@ -110,12 +110,12 @@
     },
     {
       "race_date": "2026-12-26",
-      "predicted_at": "09:28:33",
+      "predicted_at": "09:34:28",
       "venue": "阪神",
       "race_num": 1,
       "race_title": "2歳未勝利",
       "race_confidence": 1.0941927548206734,
-      "skipped": true,
+      "skipped": false,
       "horses": [
         {
           "rank": 1,
